@@ -1,58 +1,37 @@
-# CLI Word Counter
+# Terminal word counter
 
-A simple **TypeScript-based Command Line Tool** that counts words, characters, and sentences from user input text. This tool is helpful for quick text analysis directly in your terminal.
+Check the length of a line of text from the command line.
 
----
+[![CI](https://github.com/Sohail-AI-Architect/cli_word_counter/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/cli_word_counter/actions/workflows/ci.yml) ![TypeScript](https://img.shields.io/badge/TypeScript-155e75?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-374151?style=flat-square) ![License](https://img.shields.io/badge/license-MIT-166534)
 
-## Features
-- Count total **words**  
-- Count total **characters**  
-- Count total **sentences**  
-- Interactive CLI using **Inquirer.js**
+[Check runs](https://github.com/Sohail-AI-Architect/cli_word_counter/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/cli_word_counter/issues)
 
----
+## How it works
 
-## Installation
+The prompt captures a sentence and the script computes its counts locally.
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/cli_word_counter.git
+## Run locally
 
+Use Node.js 24 and npm.
 
-Navigate to the project folder:
-
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/cli_word_counter.git
 cd cli_word_counter
+npm ci --ignore-scripts
+node index.js
+~~~
 
+Try a three-word sentence and compare the result with the same text using repeated spaces.
 
-Install dependencies:
+No environment keys are required for this example.
 
-npm install
+## Verify changes
 
-Usage
+~~~sh
+npm ci --ignore-scripts
+node --check index.js
+~~~
 
-Run the program with:
+## Attribution
 
-npx ts-node index.ts
-
-
-or if you compiled TypeScript to JavaScript:
-
-node dist/index.js
-
-Example Output
-Enter your text: Hello, this is a simple word counter tool.
-Words: 8
-Characters: 44
-Sentences: 1
-
-Technologies Used
-
-TypeScript
-
-Node.js
-
-Inquirer.js
-
-License
-
-This project is licensed under the MIT License.
+The package credits Syeda Shanzay as the author.
